@@ -1,0 +1,47 @@
+N=2 C=2/1 mods=[2, 3, 4] L=12 incumbent=2 {2: 0, 3: 0, 4: 3}
+OPTIMAL N=2 C=2/1 uncovered=2/12 density=0.166666666667 witness={2: 0, 3: 0, 4: 3} nodes=5 time=0.0
+N=3 C=2/1 mods=[3, 4, 5, 6] L=60 incumbent=16 {3: 0, 4: 1, 5: 3, 6: 2}
+OPTIMAL N=3 C=2/1 uncovered=16/60 density=0.266666666667 witness={3: 0, 4: 1, 5: 3, 6: 2} nodes=27 time=0.1
+N=4 C=2/1 mods=[4, 5, 6, 7, 8] L=840 incumbent=264 {4: 0, 5: 0, 6: 5, 7: 0, 8: 2}
+OPTIMAL N=4 C=2/1 uncovered=264/840 density=0.314285714286 witness={4: 0, 5: 0, 6: 5, 7: 0, 8: 2} nodes=261 time=0.1
+N=5 C=2/1 mods=[5, 6, 7, 8, 9, 10] L=2520 incumbent=912 {5: 0, 6: 3, 7: 5, 8: 4, 9: 7, 10: 2}
+OPTIMAL N=5 C=2/1 uncovered=912/2520 density=0.361904761905 witness={5: 0, 6: 3, 7: 5, 8: 4, 9: 7, 10: 2} nodes=3611 time=0.6
+N=6 C=2/1 mods=[6, 7, 8, 9, 10, 11, 12] L=27720 incumbent=9960 {6: 2, 7: 3, 8: 7, 9: 4, 10: 1, 11: 7, 12: 0}
+OPTIMAL N=6 C=2/1 uncovered=9960/27720 density=0.359307359307 witness={6: 2, 7: 3, 8: 7, 9: 4, 10: 1, 11: 7, 12: 0} nodes=27513 time=22.6
+N=4 C=3/2 mods=[4, 5, 6] L=60 incumbent=28 {4: 0, 5: 0, 6: 5}
+OPTIMAL N=4 C=3/2 uncovered=28/60 density=0.466666666667 witness={4: 0, 5: 0, 6: 5} nodes=7 time=0.0
+N=5 C=3/2 mods=[5, 6, 7] L=210 incumbent=120 {5: 1, 6: 3, 7: 5}
+OPTIMAL N=5 C=3/2 uncovered=120/210 density=0.571428571429 witness={5: 1, 6: 3, 7: 5} nodes=8 time=0.0
+N=6 C=3/2 mods=[6, 7, 8, 9] L=504 incumbent=264 {6: 1, 7: 5, 8: 6, 9: 8}
+OPTIMAL N=6 C=3/2 uncovered=264/504 density=0.523809523810 witness={6: 1, 7: 5, 8: 6, 9: 8} nodes=66 time=0.0
+N=7 C=3/2 mods=[7, 8, 9, 10] L=2520 incumbent=1488 {7: 2, 8: 2, 9: 1, 10: 3}
+OPTIMAL N=7 C=3/2 uncovered=1488/2520 density=0.590476190476 witness={7: 2, 8: 2, 9: 1, 10: 3} nodes=83 time=0.0
+N=8 C=3/2 mods=[8, 9, 10, 11, 12] L=3960 incumbent=2180 {8: 0, 9: 3, 10: 9, 11: 9, 12: 10}
+OPTIMAL N=8 C=3/2 uncovered=2180/3960 density=0.550505050505 witness={8: 0, 9: 3, 10: 9, 11: 9, 12: 10} nodes=618 time=0.1
+N=9 C=3/2 mods=[9, 10, 11, 12, 13] L=25740 incumbent=15480 {9: 0, 10: 4, 11: 3, 12: 5, 13: 9}
+OPTIMAL N=9 C=3/2 uncovered=15480/25740 density=0.601398601399 witness={9: 0, 10: 4, 11: 3, 12: 5, 13: 9} nodes=1466 time=1.0
+N=10 C=3/2 mods=[10, 11, 12, 13, 14, 15] L=60060 incumbent=35040 {10: 5, 11: 6, 12: 8, 13: 2, 14: 0, 15: 4}
+OPTIMAL N=10 C=3/2 uncovered=35040/60060 density=0.583416583417 witness={10: 5, 11: 6, 12: 8, 13: 2, 14: 0, 15: 4} nodes=18398 time=4.8
+recount N=2 C=2/1: 2/12 claimed 2/12 OPTIMAL OK
+recount N=3 C=2/1: 16/60 claimed 16/60 OPTIMAL OK
+recount N=4 C=2/1: 264/840 claimed 264/840 OPTIMAL OK
+recount N=4 C=3/2: 28/60 claimed 28/60 OPTIMAL OK
+recount N=5 C=2/1: 912/2520 claimed 912/2520 OPTIMAL OK
+recount N=5 C=3/2: 120/210 claimed 120/210 OPTIMAL OK
+recount N=6 C=2/1: 9960/27720 claimed 9960/27720 OPTIMAL OK
+recount N=6 C=3/2: 264/504 claimed 264/504 OPTIMAL OK
+recount N=7 C=2/1: 141600/360360 claimed 141600/360360 upper bound OK
+recount N=7 C=3/2: 1488/2520 claimed 1488/2520 OPTIMAL OK
+recount N=8 C=3/2: 2180/3960 claimed 2180/3960 OPTIMAL OK
+recount N=9 C=3/2: 15480/25740 claimed 15480/25740 OPTIMAL OK
+recount N=10 C=3/2: 35040/60060 claimed 35040/60060 OPTIMAL OK
+brute   N=2 C=2/1: min=2 claimed=2 OK
+brute   N=3 C=2/1: min=16 claimed=16 OK
+brute   N=4 C=2/1: min=264 claimed=264 OK
+brute   N=4 C=3/2: min=28 claimed=28 OK
+brute   N=5 C=3/2: min=120 claimed=120 OK
+brute   N=6 C=3/2: min=264 claimed=264 OK
+brute   N=7 C=3/2: min=1488 claimed=1488 OK
+negative control tampered witness recount=288 (must != 264): OK
+negative control tampered optimum 263 vs brute 264: must differ
+PASS
